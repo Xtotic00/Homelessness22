@@ -1,0 +1,86 @@
+body{
+    color: white;
+     background-repeat: no-repeat;
+     background-size: cover;
+     background-position: center;
+     background-attachment: fixed;
+     background-color: #333333;
+     background-image: url(DINGDING.png);
+
+}
+
+
+.big-btno {
+  padding: 20px 40px;    
+  font-size: 24px; 
+  background-color: #4d2b009f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer; 
+  margin-left: 449px;
+}
+
+.big-btnt {
+  padding: 20px 40px;    
+  font-size: 24px; 
+  background-color: #4d2b009f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer; 
+  margin-left: 50px;
+}
+
+.big-btntt {
+  padding: 20px 40px;    
+  font-size: 24px; 
+  background-color: #4d2b009f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer; 
+  margin-left: 50px;
+}
+
+.ig{
+  position: fixed;
+  left: 0;
+  top: 200px; 
+  width: 250px;
+  height: 150px;
+}
+
+.yt{
+  position: fixed;
+  left: 0;
+  top: 550px; 
+  width: 250px;
+
+}
+
+.tw{
+  position: fixed;
+  left: 0;
+  top: 360px; 
+  width: 250px;
+}
+
+.Text{
+  font-size: 40px;
+  padding: 50px;
+  text-align: center;
+}
+
+.homelesstents{ 
+  height: 360px;
+  width: 500px;
+  margin-left: 200;
+  
+
+}
+
+.helpinghomeless{
+  right: 0;
+  margin-left: 550;
+}
